@@ -1,0 +1,22 @@
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+import pandas as pd
+plt.rcParams.update({'font.family':'sans-serif','font.sans-serif':['Inter','Helvetica','Arial','DejaVu Sans'],'font.size':11,'axes.edgecolor':'#c2c2c2','axes.labelcolor':'#666666','xtick.color':'#666666','ytick.color':'#666666','text.color':'#191919'})
+d=pd.read_csv('chart_curve_99.csv')
+d=d[d.dataset=='all banks'].sort_values('last_change_median')
+f,a=plt.subplots(figsize=(9.5,5.6))
+for c,k,l in (('FIXED','#00b894','One fixed level'),('LQR1','#f47230','Straight line'),('LLQAR1','#257de0','LLQAR')): a.plot(d.last_change_median,d[c],color=k,lw=2,label=l)
+a.plot(d.last_change_median,d.actual_99,'o',color='#191919',ms=7,mec='white',mew=1.5,label='What happened')
+a.spines[['top','right','left']].set_visible(False)
+a.grid(axis='y',color='#e7e7e7')
+a.set_axisbelow(True)
+a.tick_params(length=0)
+a.set_ylim(0,80)
+a.set_xlabel("Deposit growth last quarter (%)")
+a.set_ylabel('Worst 1% outflow next quarter (%)')
+f.suptitle('Worst-case deposit losses are U-shaped in past growth',x=.02,y=.985,ha='left',fontsize=15,fontweight='bold')
+f.text(.02,.905,'99th percentile of next-quarter outflow, 202,357 US bank-quarters, 2016 Q1 to 2026 Q3',color='#666666')
+f.legend(*a.get_legend_handles_labels(),loc='lower center',ncol=4,frameon=False,labelcolor='#666666')
+f.subplots_adjust(left=.08,right=.98,top=.86,bottom=.19)
+f.savefig('figures/u_shape.png',dpi=160)

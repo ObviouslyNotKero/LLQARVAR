@@ -1,0 +1,79 @@
+# Bank Deposit Outflows: LLQAR with Enough Data
+
+A follow-up to the [VaR backtest](../README.md). LLQAR gives most weight to past cases that look like today, so on one daily price series it can run short of data after a large move. This test moves it to a problem with thousands of similar cases: how much of its deposits a US bank could lose next quarter, given how its deposits changed last quarter.
+
+> **Headline result.** The worst 1% of outflows is U-shaped in past growth. Banks that just shrank fast and banks that just grew fast both face much larger losses than stable ones. On 202,357 bank-quarters from 2016 to 2026, LLQAR's 99% pinball loss is 20.1% below one fixed level and 16.8% below a straight-line quantile regression. A finely cut table of past growth does almost as well, so the finding is the shape more than the algorithm.
+
+![Worst 1% outflow against last quarter's growth](figures/u_shape.png)
+
+## Results
+
+All figures are for the 99% level on 2016 Q1 to 2026 Q3. The target breach rate is 1%. The last column shows the lowest and highest breach rate across eight groups of past growth.
+
+| Model | Inputs | Pinball loss | Against the fixed level (95% interval) | Breach rate (%) | Range across groups (%) |
+|---|---|---:|---:|---:|---:|
+| Fixed level | None | 0.1871 | | 0.85 | 0.24 to 8.34 |
+| Straight line | Growth | 0.1798 | -3.9% (-5.0 to -2.7) | 0.83 | 0.28 to 13.21 |
+| V-shaped line | Growth | 0.1581 | -15.5% (-17.6 to -13.1) | 0.93 | 0.34 to 3.33 |
+| Table of past growth | Growth | 0.1503 | -19.7% (-21.9 to -17.4) | 0.98 | 0.79 to 1.00 |
+| LightGBM | Growth | 0.1517 | -19.0% (-21.2 to -16.6) | 0.93 | 0.76 to 0.95 |
+| **LLQAR** | Growth | 0.1496 | -20.1% (-22.2 to -17.9) | 0.91 | 0.76 to 0.95 |
+| Volatility scaling | Volatility | 0.1425 | -23.9% (-26.7 to -21.0) | 0.92 | 0.56 to 1.64 |
+| Straight line | Growth, volatility, size | 0.1355 | -27.6% (-29.5 to -25.7) | 0.92 | 0.80 to 2.78 |
+| LightGBM | Growth, volatility, size | 0.1324 | -29.3% (-31.3 to -27.1) | 1.00 | 0.68 to 1.37 |
+| **LLQAR** | Growth, volatility | 0.1327 | -29.1% (-31.1 to -27.0) | 0.85 | 0.54 to 1.23 |
+
+Intervals come from 2,000 resamples of whole quarters. `results.csv` has every model, level and subset.
+
+## Where it falls short
+
+- **The local fit adds little.** With growth alone LLQAR is 0.5% better than the table. With volatility added it ties LightGBM.
+- **Volatility matters more than growth.** Scaling by each bank's own past volatility beats growth-only LLQAR by about 5%.
+- **The extremes carry the gain.** For banks that moved by less than 10%, LLQAR is only 2.7% better than a fixed level set from those banks alone. That check was added after the main test.
+- **It did not see 2023 coming.** First Republic lost 40.8% of its deposits in 2023 Q1. The two-input LLQAR put its worst case at 9.9%.
+- **Failed banks are missing.** All 36 banks that failed in the test period filed no report for that quarter. Counting the 28 that meet the sample rules as total losses leaves the ranking unchanged.
+- **It is slightly too cautious.** The Kupiec and Christoffersen tests reject both LLQAR versions because a sample this large detects a breach rate of 0.91% or 0.85% against 1%.
+- **This is not a test of the liquidity coverage rule.** That rule covers a 30-day stress by deposit type. This test covers total deposits over a quarter.
+
+## Data and method
+
+- **Source:** the free [FDIC API](https://api.fdic.gov/banks/docs/), every quarter from 1992 Q4 to 2026 Q3.
+- **Target:** the percentage of total deposits lost over the next quarter.
+- **Cleaning:** quarters with a merger, branch sale, charter change or failure deal are removed, because they move deposits without a customer leaving.
+- **Sample:** banks with at least $25m of deposits and enough history to measure volatility.
+- **Split:** settings were chosen on 1996 to 2015. Each test year uses a model refitted on earlier quarters only.
+- **LLQAR here:** the same local linear quantile fit as the VaR project, pooled across banks and without the time-lag weight. The window widens until at least 1,000 cases carry weight.
+
+`plan.md` holds the models, settings and win rules fixed before the 2016 to 2026 results were scored. It gives 47 settings tried per sample, but the correct count is 46.
+
+## Reproducing the results
+
+Tested on Python 3.13. The run takes about 30 minutes on two cores after the download.
+
+```bash
+cd deposits
+pip install -r requirements.txt
+mkdir raw
+
+python download.py q
+python download.py h
+python download.py f
+
+python run.py panel
+python run.py tune 0
+python run.py tune 1000000
+python run.py test 0
+python run.py test 1000000
+python run.py score
+python run.py context
+python tests.py
+python make_figure.py
+```
+
+`tune` and `test` stop after about four minutes and save their progress. Repeat each one until it prints `left 0`. The FDIC revises old filings, so a fresh download can move the numbers slightly.
+
+## Related work
+
+- Gelman, M., & MacKinlay, A. (2023). [*Dynamic Deposits: The Role of Inflows on Future Outflows*](https://www.communitybanking.org/-/media/files/communitybanking/2023/dynamic-deposits-the-role-of-inflows-on-future-outflows.pdf?sc_lang=en). Links past inflows to later outflows on average.
+- European Central Bank. [Working Paper 3092](https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp3092~84ac652507.en.pdf). Fits straight-line quantile regressions to deposit growth using digital use, size and profit.
+- Ma, H. (2026). [*Public Measurement of Bank Deposit Betas and Deposit Runoff Risk*](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6859298). Uses the same filings to link average deposit growth to interest rates.
