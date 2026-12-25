@@ -1,4 +1,4 @@
-# LLQAR vs GARCH: Value-at-Risk Backtesting on Crypto and Equities
+# LLQAR for Tail Risk: Bank Deposits and Daily VaR
 
 A rolling out-of-sample backtest of one-day-ahead Value-at-Risk (VaR) forecasts for Bitcoin, Ethereum, Tesla and the S&P 500. It tests whether the local linear quantile autoregression (LLQAR) method proposed by Kamronnaher et al. (2024) beats standard GARCH models, and whether any advantage appears in crisis periods.
 
