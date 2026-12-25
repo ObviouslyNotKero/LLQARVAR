@@ -6,9 +6,43 @@ A follow-up to the [VaR backtest](../README.md). LLQAR gives most weight to past
 
 ![Worst 1% outflow against last quarter's growth](figures/u_shape.png)
 
+## Why it is U-shaped
+
+The chart shows a pattern and does not prove a cause. I looked at the worst 1% of outcomes from 2016 to 2026 at each end:
+
+- **After growth above 10%, some of the money was only passing through.** In 44% of these 109 cases, deposits ended within 10% of where they had been two quarters earlier. A reporting error that was later corrected would look the same in this data.
+- **After a fall of more than 10%, some banks were probably closing down.** About half of these cases stopped filing within a year, against 3% of all banks. There are only 22 cases, so this is a hint.
+
+A straight line cannot rise at both ends, which is why it does badly here. This check was added after the main test.
+
 ## Results
 
 All figures are for the 99% level on 2016 Q1 to 2026 Q3. The target breach rate is 1%. The last column shows the lowest and highest breach rate across eight groups of past growth.
+
+| Model | Inputs | Pinball loss | Against the fixed level (95% interval) | Breach rate (%) | Range across groups (%) |
+|---|---|---:|---:|---:|---:|
+| Fixed level | None | 0.1871 | | 0.85 | 0.24 to 8.34 |
+| Straight line | Growth | 0.1798 | -3.9% (-5.0 to -2.7) | 0.83 | 0.28 to 13.21 |
+| Table of past growth | Growth | 0.1503 | -19.7% (-21.9 to -17.4) | 0.98 | 0.79 to 1.00 |
+| **LLQAR** | Growth | 0.1496 | -20.1% (-22.2 to -17.9) | 0.91 | 0.76 to 0.95 |
+| Straight line | Growth, volatility, size | 0.1355 | -27.6% (-29.5 to -25.7) | 0.92 | 0.80 to 2.78 |
+| **LLQAR** | Growth, volatility | 0.1327 | -29.1% (-31.1 to -27.0) | 0.85 | 0.54 to 1.23 |
+
+Intervals come from 2,000 resamples of whole quarters. LightGBM with all three inputs scored slightly better than any model here, a tie with two-input LLQAR. The [full table](#all-models) lists ten models.
+
+## Where it falls short
+
+- **The local fit adds little.** With growth alone LLQAR is 0.5% better than the table. With volatility added it ties LightGBM.
+- **Volatility matters more than growth.** Scaling by each bank's own past volatility beats growth-only LLQAR by about 5%.
+- **The extremes carry the gain.** For banks that moved by less than 10%, LLQAR is only 2.7% better than a fixed level set from those banks alone. That check was added after the main test.
+- **It did not see 2023 coming.** First Republic lost 40.8% of its deposits in 2023 Q1. The two-input LLQAR put its worst case at 9.9%.
+- **Failed banks are missing.** All 36 banks that failed in the test period filed no report for that quarter. Counting the 28 that meet the sample rules as total losses leaves the ranking unchanged.
+- **It is slightly too cautious.** The Kupiec and Christoffersen tests reject both LLQAR versions because a sample this large detects a breach rate of 0.91% or 0.85% against 1%.
+- **This is not a test of the liquidity coverage rule.** That rule covers a 30-day stress by deposit type. This test covers total deposits over a quarter.
+
+## All models
+
+Same test and columns as the results table above. `results.csv` has every model, level and subset.
 
 | Model | Inputs | Pinball loss | Against the fixed level (95% interval) | Breach rate (%) | Range across groups (%) |
 |---|---|---:|---:|---:|---:|
@@ -22,18 +56,6 @@ All figures are for the 99% level on 2016 Q1 to 2026 Q3. The target breach rate 
 | Straight line | Growth, volatility, size | 0.1355 | -27.6% (-29.5 to -25.7) | 0.92 | 0.80 to 2.78 |
 | LightGBM | Growth, volatility, size | 0.1324 | -29.3% (-31.3 to -27.1) | 1.00 | 0.68 to 1.37 |
 | **LLQAR** | Growth, volatility | 0.1327 | -29.1% (-31.1 to -27.0) | 0.85 | 0.54 to 1.23 |
-
-Intervals come from 2,000 resamples of whole quarters. `results.csv` has every model, level and subset.
-
-## Where it falls short
-
-- **The local fit adds little.** With growth alone LLQAR is 0.5% better than the table. With volatility added it ties LightGBM.
-- **Volatility matters more than growth.** Scaling by each bank's own past volatility beats growth-only LLQAR by about 5%.
-- **The extremes carry the gain.** For banks that moved by less than 10%, LLQAR is only 2.7% better than a fixed level set from those banks alone. That check was added after the main test.
-- **It did not see 2023 coming.** First Republic lost 40.8% of its deposits in 2023 Q1. The two-input LLQAR put its worst case at 9.9%.
-- **Failed banks are missing.** All 36 banks that failed in the test period filed no report for that quarter. Counting the 28 that meet the sample rules as total losses leaves the ranking unchanged.
-- **It is slightly too cautious.** The Kupiec and Christoffersen tests reject both LLQAR versions because a sample this large detects a breach rate of 0.91% or 0.85% against 1%.
-- **This is not a test of the liquidity coverage rule.** That rule covers a 30-day stress by deposit type. This test covers total deposits over a quarter.
 
 ## Data and method
 

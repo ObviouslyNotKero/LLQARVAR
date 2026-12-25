@@ -2,11 +2,26 @@
 
 A rolling out-of-sample backtest of one-day-ahead Value-at-Risk (VaR) forecasts for Bitcoin, Ethereum, Tesla and the S&P 500. It tests whether the local linear quantile autoregression (LLQAR) method proposed by Kamronnaher et al. (2024) beats standard GARCH models, and whether any advantage appears in crisis periods.
 
+## Main result: bank deposit outflows
+
+The daily VaR backtest below failed. LLQAR needs plenty of past cases that look like today, so I moved it to a problem that has them: how much of its deposits a US bank could lose next quarter.
+
+![Worst 1% outflow against last quarter's growth](deposits/figures/u_shape.png)
+
+- **The risk is U-shaped.** Banks that just shrank fast and banks that just grew fast both face much larger worst-case losses than stable ones.
+- **LLQAR fits that shape.** On 202,357 unseen bank-quarters its 99% pinball loss is 20.1% below one fixed level and 16.8% below a straight line.
+- **A simple table comes within 0.5%**, so the finding is the shape more than the algorithm.
+- **A live forecast for 2026 Q4** was published before the quarter ended and will be scored once the data is out.
+
+Full results, limits and code are in [`deposits/`](deposits/README.md).
+
+## Original project: daily VaR
+
 > **Headline result.** In this implementation, LLQAR does **not** outperform GARCH or plain historical simulation. It has the highest pinball loss on every asset at both confidence levels, its only coverage advantage is over the GARCH models on the S&P 500 at 95%, and it is weakest in sudden-shock regimes such as the COVID crash. The result is a negative one, and the [limitations](#limitations) section explains how far it can be generalised.
 
-**Follow-up (December 2026):** [LLQAR on bank deposit outflows](deposits/README.md), a problem with thousands of similar cases to learn from. There it beats a fixed level and a straight line on 202,357 unseen bank-quarters, although a simple table comes close.
-
 ## Contents
+
+These sections cover the VaR backtest.
 
 1. [Key findings](#key-findings)
 2. [Research question](#research-question)
