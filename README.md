@@ -4,6 +4,8 @@ A rolling out-of-sample backtest of one-day-ahead Value-at-Risk (VaR) forecasts 
 
 > **Headline result.** In this implementation, LLQAR does **not** outperform GARCH or plain historical simulation. It has the highest pinball loss on every asset at both confidence levels, its only coverage advantage is over the GARCH models on the S&P 500 at 95%, and it is weakest in sudden-shock regimes such as the COVID crash. The result is a negative one, and the [limitations](#limitations) section explains how far it can be generalised.
 
+**Follow-up (December 2026):** [LLQAR on bank deposit outflows](deposits/README.md), a problem with thousands of similar cases to learn from. There it beats a fixed level and a straight line on 202,357 unseen bank-quarters, although a simple table comes close.
+
 ## Contents
 
 1. [Key findings](#key-findings)
@@ -295,6 +297,7 @@ Each run writes per-asset forecast, backtest and regime CSVs, a combined `backte
 ├── make_figures.py      # builds the figures in this README from the results
 ├── requirements.txt
 ├── figures/             # charts used in this README
+├── deposits/            # follow-up test on US bank deposit outflows
 └── README.md
 ```
 

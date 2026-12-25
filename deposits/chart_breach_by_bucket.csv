@@ -1,0 +1,521 @@
+dataset,model,role,last_change_bucket,n,breach_pct,lo,hi
+all banks,FIXED,institutional,"(-inf, -10.0]",2195,8.337,7.114,9.606
+all banks,FIXED,institutional,"(-10.0, -5.0]",8855,1.186,0.87,1.54
+all banks,FIXED,institutional,"(-5.0, -2.0]",26001,0.492,0.401,0.593
+all banks,FIXED,institutional,"(-2.0, 0.0]",38870,0.26,0.201,0.324
+all banks,FIXED,institutional,"(0.0, 2.0]",45869,0.242,0.188,0.297
+all banks,FIXED,institutional,"(2.0, 5.0]",44556,0.375,0.306,0.454
+all banks,FIXED,institutional,"(5.0, 10.0]",25204,0.889,0.711,1.107
+all banks,FIXED,institutional,"(10.0, inf]",10807,6.44,4.557,8.816
+all banks,LQR1,institutional,"(-inf, -10.0]",2195,13.212,11.593,14.811
+all banks,LQR1,institutional,"(-10.0, -5.0]",8855,2.722,2.31,3.167
+all banks,LQR1,institutional,"(-5.0, -2.0]",26001,0.831,0.677,0.99
+all banks,LQR1,institutional,"(-2.0, 0.0]",38870,0.345,0.276,0.419
+all banks,LQR1,institutional,"(0.0, 2.0]",45869,0.283,0.227,0.343
+all banks,LQR1,institutional,"(2.0, 5.0]",44556,0.352,0.288,0.424
+all banks,LQR1,institutional,"(5.0, 10.0]",25204,0.615,0.486,0.786
+all banks,LQR1,institutional,"(10.0, inf]",10807,3.266,2.237,4.572
+all banks,ABS1,simple_baseline,"(-inf, -10.0]",2195,3.326,2.604,4.063
+all banks,ABS1,simple_baseline,"(-10.0, -5.0]",8855,0.339,0.217,0.476
+all banks,ABS1,simple_baseline,"(-5.0, -2.0]",26001,0.473,0.37,0.584
+all banks,ABS1,simple_baseline,"(-2.0, 0.0]",38870,1.212,1.0,1.455
+all banks,ABS1,simple_baseline,"(0.0, 2.0]",45869,1.358,1.086,1.66
+all banks,ABS1,simple_baseline,"(2.0, 5.0]",44556,0.743,0.609,0.902
+all banks,ABS1,simple_baseline,"(5.0, 10.0]",25204,0.536,0.419,0.685
+all banks,ABS1,simple_baseline,"(10.0, inf]",10807,0.916,0.603,1.33
+all banks,QUAD1,simple_baseline,"(-inf, -10.0]",2195,2.005,1.445,2.597
+all banks,QUAD1,simple_baseline,"(-10.0, -5.0]",8855,0.361,0.229,0.509
+all banks,QUAD1,simple_baseline,"(-5.0, -2.0]",26001,0.469,0.368,0.579
+all banks,QUAD1,simple_baseline,"(-2.0, 0.0]",38870,1.037,0.846,1.259
+all banks,QUAD1,simple_baseline,"(0.0, 2.0]",45869,1.437,1.156,1.743
+all banks,QUAD1,simple_baseline,"(2.0, 5.0]",44556,0.882,0.731,1.061
+all banks,QUAD1,simple_baseline,"(5.0, 10.0]",25204,0.544,0.423,0.698
+all banks,QUAD1,simple_baseline,"(10.0, inf]",10807,0.861,0.532,1.313
+all banks,BIN1,simple_baseline,"(-inf, -10.0]",2195,0.957,0.612,1.34
+all banks,BIN1,simple_baseline,"(-10.0, -5.0]",8855,0.791,0.551,1.061
+all banks,BIN1,simple_baseline,"(-5.0, -2.0]",26001,0.962,0.794,1.143
+all banks,BIN1,simple_baseline,"(-2.0, 0.0]",38870,0.967,0.795,1.165
+all banks,BIN1,simple_baseline,"(0.0, 2.0]",45869,0.988,0.786,1.203
+all banks,BIN1,simple_baseline,"(2.0, 5.0]",44556,1.003,0.838,1.199
+all banks,BIN1,simple_baseline,"(5.0, 10.0]",25204,1.0,0.788,1.263
+all banks,BIN1,simple_baseline,"(10.0, inf]",10807,0.99,0.634,1.486
+all banks,LGB1,ml_baseline,"(-inf, -10.0]",2195,0.82,0.439,1.283
+all banks,LGB1,ml_baseline,"(-10.0, -5.0]",8855,0.757,0.508,1.049
+all banks,LGB1,ml_baseline,"(-5.0, -2.0]",26001,0.896,0.734,1.074
+all banks,LGB1,ml_baseline,"(-2.0, 0.0]",38870,0.936,0.769,1.126
+all banks,LGB1,ml_baseline,"(0.0, 2.0]",45869,0.946,0.744,1.164
+all banks,LGB1,ml_baseline,"(2.0, 5.0]",44556,0.943,0.788,1.132
+all banks,LGB1,ml_baseline,"(5.0, 10.0]",25204,0.952,0.741,1.226
+all banks,LGB1,ml_baseline,"(10.0, inf]",10807,0.935,0.607,1.399
+all banks,LLQAR1,llqar,"(-inf, -10.0]",2195,0.911,0.553,1.312
+all banks,LLQAR1,llqar,"(-10.0, -5.0]",8855,0.757,0.519,1.034
+all banks,LLQAR1,llqar,"(-5.0, -2.0]",26001,0.873,0.713,1.046
+all banks,LLQAR1,llqar,"(-2.0, 0.0]",38870,0.918,0.764,1.098
+all banks,LLQAR1,llqar,"(0.0, 2.0]",45869,0.933,0.739,1.149
+all banks,LLQAR1,llqar,"(2.0, 5.0]",44556,0.947,0.791,1.133
+all banks,LLQAR1,llqar,"(5.0, 10.0]",25204,0.928,0.722,1.191
+all banks,LLQAR1,llqar,"(10.0, inf]",10807,0.879,0.552,1.345
+all banks,LQR3,institutional,"(-inf, -10.0]",2195,2.779,1.975,3.609
+all banks,LQR3,institutional,"(-10.0, -5.0]",8855,1.163,0.883,1.45
+all banks,LQR3,institutional,"(-5.0, -2.0]",26001,0.931,0.766,1.094
+all banks,LQR3,institutional,"(-2.0, 0.0]",38870,0.875,0.728,1.024
+all banks,LQR3,institutional,"(0.0, 2.0]",45869,0.857,0.692,1.038
+all banks,LQR3,institutional,"(2.0, 5.0]",44556,0.799,0.645,0.964
+all banks,LQR3,institutional,"(5.0, 10.0]",25204,0.869,0.672,1.123
+all banks,LQR3,institutional,"(10.0, inf]",10807,1.332,0.861,1.998
+all banks,ABS3,simple_baseline,"(-inf, -10.0]",2195,2.141,1.456,2.871
+all banks,ABS3,simple_baseline,"(-10.0, -5.0]",8855,0.452,0.283,0.644
+all banks,ABS3,simple_baseline,"(-5.0, -2.0]",26001,0.688,0.579,0.796
+all banks,ABS3,simple_baseline,"(-2.0, 0.0]",38870,1.073,0.888,1.275
+all banks,ABS3,simple_baseline,"(0.0, 2.0]",45869,1.169,0.941,1.418
+all banks,ABS3,simple_baseline,"(2.0, 5.0]",44556,0.855,0.678,1.047
+all banks,ABS3,simple_baseline,"(5.0, 10.0]",25204,0.734,0.569,0.943
+all banks,ABS3,simple_baseline,"(10.0, inf]",10807,0.898,0.567,1.354
+all banks,VOLSC,simple_baseline,"(-inf, -10.0]",2195,1.64,1.069,2.231
+all banks,VOLSC,simple_baseline,"(-10.0, -5.0]",8855,0.565,0.402,0.738
+all banks,VOLSC,simple_baseline,"(-5.0, -2.0]",26001,0.781,0.627,0.943
+all banks,VOLSC,simple_baseline,"(-2.0, 0.0]",38870,1.212,1.015,1.416
+all banks,VOLSC,simple_baseline,"(0.0, 2.0]",45869,1.123,0.905,1.36
+all banks,VOLSC,simple_baseline,"(2.0, 5.0]",44556,0.842,0.694,0.997
+all banks,VOLSC,simple_baseline,"(5.0, 10.0]",25204,0.563,0.409,0.761
+all banks,VOLSC,simple_baseline,"(10.0, inf]",10807,0.564,0.333,0.901
+all banks,BIN2,simple_baseline,"(-inf, -10.0]",2195,1.64,1.057,2.29
+all banks,BIN2,simple_baseline,"(-10.0, -5.0]",8855,0.621,0.449,0.808
+all banks,BIN2,simple_baseline,"(-5.0, -2.0]",26001,0.973,0.816,1.126
+all banks,BIN2,simple_baseline,"(-2.0, 0.0]",38870,1.111,0.919,1.326
+all banks,BIN2,simple_baseline,"(0.0, 2.0]",45869,1.121,0.908,1.345
+all banks,BIN2,simple_baseline,"(2.0, 5.0]",44556,1.062,0.879,1.265
+all banks,BIN2,simple_baseline,"(5.0, 10.0]",25204,1.107,0.864,1.412
+all banks,BIN2,simple_baseline,"(10.0, inf]",10807,0.777,0.494,1.176
+all banks,LGB3,ml_baseline,"(-inf, -10.0]",2195,1.367,0.882,1.85
+all banks,LGB3,ml_baseline,"(-10.0, -5.0]",8855,0.678,0.449,0.941
+all banks,LGB3,ml_baseline,"(-5.0, -2.0]",26001,0.85,0.709,0.989
+all banks,LGB3,ml_baseline,"(-2.0, 0.0]",38870,0.926,0.76,1.107
+all banks,LGB3,ml_baseline,"(0.0, 2.0]",45869,1.088,0.874,1.325
+all banks,LGB3,ml_baseline,"(2.0, 5.0]",44556,1.075,0.875,1.299
+all banks,LGB3,ml_baseline,"(5.0, 10.0]",25204,1.143,0.884,1.468
+all banks,LGB3,ml_baseline,"(10.0, inf]",10807,0.777,0.494,1.168
+all banks,LLQAR2,llqar_variant,"(-inf, -10.0]",2195,1.23,0.765,1.73
+all banks,LLQAR2,llqar_variant,"(-10.0, -5.0]",8855,0.542,0.365,0.743
+all banks,LLQAR2,llqar_variant,"(-5.0, -2.0]",26001,0.804,0.669,0.935
+all banks,LLQAR2,llqar_variant,"(-2.0, 0.0]",38870,0.813,0.666,0.97
+all banks,LLQAR2,llqar_variant,"(0.0, 2.0]",45869,0.972,0.79,1.169
+all banks,LLQAR2,llqar_variant,"(2.0, 5.0]",44556,0.864,0.688,1.06
+all banks,LLQAR2,llqar_variant,"(5.0, 10.0]",25204,0.845,0.653,1.085
+all banks,LLQAR2,llqar_variant,"(10.0, inf]",10807,0.787,0.485,1.205
+"above $1bn, pooled model",FIXED,institutional,"(-inf, -10.0]",436,12.844,9.746,16.072
+"above $1bn, pooled model",FIXED,institutional,"(-10.0, -5.0]",1034,2.321,1.372,3.437
+"above $1bn, pooled model",FIXED,institutional,"(-5.0, -2.0]",3471,0.807,0.518,1.128
+"above $1bn, pooled model",FIXED,institutional,"(-2.0, 0.0]",6480,0.401,0.259,0.564
+"above $1bn, pooled model",FIXED,institutional,"(0.0, 2.0]",8816,0.284,0.174,0.403
+"above $1bn, pooled model",FIXED,institutional,"(2.0, 5.0]",8507,0.447,0.306,0.603
+"above $1bn, pooled model",FIXED,institutional,"(5.0, 10.0]",4325,1.133,0.801,1.498
+"above $1bn, pooled model",FIXED,institutional,"(10.0, inf]",2020,7.772,4.924,11.539
+"above $1bn, pooled model",LQR1,institutional,"(-inf, -10.0]",436,18.349,15.0,21.655
+"above $1bn, pooled model",LQR1,institutional,"(-10.0, -5.0]",1034,4.836,3.42,6.455
+"above $1bn, pooled model",LQR1,institutional,"(-5.0, -2.0]",3471,1.181,0.86,1.542
+"above $1bn, pooled model",LQR1,institutional,"(-2.0, 0.0]",6480,0.509,0.348,0.695
+"above $1bn, pooled model",LQR1,institutional,"(0.0, 2.0]",8816,0.318,0.208,0.438
+"above $1bn, pooled model",LQR1,institutional,"(2.0, 5.0]",8507,0.411,0.276,0.566
+"above $1bn, pooled model",LQR1,institutional,"(5.0, 10.0]",4325,0.948,0.645,1.279
+"above $1bn, pooled model",LQR1,institutional,"(10.0, inf]",2020,4.851,2.952,7.537
+"above $1bn, pooled model",ABS1,simple_baseline,"(-inf, -10.0]",436,5.963,3.872,8.255
+"above $1bn, pooled model",ABS1,simple_baseline,"(-10.0, -5.0]",1034,0.967,0.447,1.551
+"above $1bn, pooled model",ABS1,simple_baseline,"(-5.0, -2.0]",3471,0.634,0.377,0.95
+"above $1bn, pooled model",ABS1,simple_baseline,"(-2.0, 0.0]",6480,1.111,0.785,1.501
+"above $1bn, pooled model",ABS1,simple_baseline,"(0.0, 2.0]",8816,1.032,0.748,1.355
+"above $1bn, pooled model",ABS1,simple_baseline,"(2.0, 5.0]",8507,0.67,0.461,0.907
+"above $1bn, pooled model",ABS1,simple_baseline,"(5.0, 10.0]",4325,0.809,0.525,1.129
+"above $1bn, pooled model",ABS1,simple_baseline,"(10.0, inf]",2020,1.535,0.804,2.686
+"above $1bn, pooled model",QUAD1,simple_baseline,"(-inf, -10.0]",436,2.982,1.279,4.847
+"above $1bn, pooled model",QUAD1,simple_baseline,"(-10.0, -5.0]",1034,0.967,0.447,1.551
+"above $1bn, pooled model",QUAD1,simple_baseline,"(-5.0, -2.0]",3471,0.634,0.377,0.95
+"above $1bn, pooled model",QUAD1,simple_baseline,"(-2.0, 0.0]",6480,1.003,0.693,1.389
+"above $1bn, pooled model",QUAD1,simple_baseline,"(0.0, 2.0]",8816,1.112,0.811,1.459
+"above $1bn, pooled model",QUAD1,simple_baseline,"(2.0, 5.0]",8507,0.776,0.549,1.035
+"above $1bn, pooled model",QUAD1,simple_baseline,"(5.0, 10.0]",4325,0.809,0.525,1.129
+"above $1bn, pooled model",QUAD1,simple_baseline,"(10.0, inf]",2020,1.287,0.675,2.224
+"above $1bn, pooled model",BIN1,simple_baseline,"(-inf, -10.0]",436,1.376,0.448,2.472
+"above $1bn, pooled model",BIN1,simple_baseline,"(-10.0, -5.0]",1034,1.741,0.961,2.651
+"above $1bn, pooled model",BIN1,simple_baseline,"(-5.0, -2.0]",3471,1.239,0.846,1.7
+"above $1bn, pooled model",BIN1,simple_baseline,"(-2.0, 0.0]",6480,0.91,0.633,1.244
+"above $1bn, pooled model",BIN1,simple_baseline,"(0.0, 2.0]",8816,0.771,0.545,1.024
+"above $1bn, pooled model",BIN1,simple_baseline,"(2.0, 5.0]",8507,0.788,0.567,1.034
+"above $1bn, pooled model",BIN1,simple_baseline,"(5.0, 10.0]",4325,1.295,0.944,1.723
+"above $1bn, pooled model",BIN1,simple_baseline,"(10.0, inf]",2020,1.634,0.878,2.843
+"above $1bn, pooled model",LGB1,ml_baseline,"(-inf, -10.0]",436,0.917,0.227,1.81
+"above $1bn, pooled model",LGB1,ml_baseline,"(-10.0, -5.0]",1034,1.741,0.931,2.694
+"above $1bn, pooled model",LGB1,ml_baseline,"(-5.0, -2.0]",3471,1.152,0.798,1.56
+"above $1bn, pooled model",LGB1,ml_baseline,"(-2.0, 0.0]",6480,0.895,0.616,1.218
+"above $1bn, pooled model",LGB1,ml_baseline,"(0.0, 2.0]",8816,0.726,0.503,0.976
+"above $1bn, pooled model",LGB1,ml_baseline,"(2.0, 5.0]",8507,0.788,0.566,1.031
+"above $1bn, pooled model",LGB1,ml_baseline,"(5.0, 10.0]",4325,1.202,0.877,1.594
+"above $1bn, pooled model",LGB1,ml_baseline,"(10.0, inf]",2020,1.535,0.797,2.686
+"above $1bn, pooled model",LLQAR1,llqar,"(-inf, -10.0]",436,0.917,0.224,1.857
+"above $1bn, pooled model",LLQAR1,llqar,"(-10.0, -5.0]",1034,1.644,0.894,2.507
+"above $1bn, pooled model",LLQAR1,llqar,"(-5.0, -2.0]",3471,1.181,0.82,1.593
+"above $1bn, pooled model",LLQAR1,llqar,"(-2.0, 0.0]",6480,0.91,0.643,1.22
+"above $1bn, pooled model",LLQAR1,llqar,"(0.0, 2.0]",8816,0.703,0.484,0.947
+"above $1bn, pooled model",LLQAR1,llqar,"(2.0, 5.0]",8507,0.811,0.594,1.055
+"above $1bn, pooled model",LLQAR1,llqar,"(5.0, 10.0]",4325,1.179,0.85,1.567
+"above $1bn, pooled model",LLQAR1,llqar,"(10.0, inf]",2020,1.535,0.804,2.728
+"above $1bn, pooled model",LQR3,institutional,"(-inf, -10.0]",436,3.211,1.546,4.99
+"above $1bn, pooled model",LQR3,institutional,"(-10.0, -5.0]",1034,1.547,0.822,2.326
+"above $1bn, pooled model",LQR3,institutional,"(-5.0, -2.0]",3471,1.268,0.91,1.649
+"above $1bn, pooled model",LQR3,institutional,"(-2.0, 0.0]",6480,0.586,0.358,0.841
+"above $1bn, pooled model",LQR3,institutional,"(0.0, 2.0]",8816,0.59,0.391,0.819
+"above $1bn, pooled model",LQR3,institutional,"(2.0, 5.0]",8507,0.423,0.292,0.57
+"above $1bn, pooled model",LQR3,institutional,"(5.0, 10.0]",4325,0.555,0.338,0.805
+"above $1bn, pooled model",LQR3,institutional,"(10.0, inf]",2020,1.782,0.997,2.994
+"above $1bn, pooled model",ABS3,simple_baseline,"(-inf, -10.0]",436,2.294,0.767,4.11
+"above $1bn, pooled model",ABS3,simple_baseline,"(-10.0, -5.0]",1034,0.774,0.283,1.383
+"above $1bn, pooled model",ABS3,simple_baseline,"(-5.0, -2.0]",3471,0.893,0.605,1.206
+"above $1bn, pooled model",ABS3,simple_baseline,"(-2.0, 0.0]",6480,0.787,0.529,1.077
+"above $1bn, pooled model",ABS3,simple_baseline,"(0.0, 2.0]",8816,0.805,0.573,1.065
+"above $1bn, pooled model",ABS3,simple_baseline,"(2.0, 5.0]",8507,0.47,0.322,0.634
+"above $1bn, pooled model",ABS3,simple_baseline,"(5.0, 10.0]",4325,0.486,0.298,0.696
+"above $1bn, pooled model",ABS3,simple_baseline,"(10.0, inf]",2020,1.337,0.67,2.372
+"above $1bn, pooled model",VOLSC,simple_baseline,"(-inf, -10.0]",436,1.376,0.475,2.371
+"above $1bn, pooled model",VOLSC,simple_baseline,"(-10.0, -5.0]",1034,0.87,0.312,1.535
+"above $1bn, pooled model",VOLSC,simple_baseline,"(-5.0, -2.0]",3471,1.124,0.748,1.552
+"above $1bn, pooled model",VOLSC,simple_baseline,"(-2.0, 0.0]",6480,0.988,0.716,1.274
+"above $1bn, pooled model",VOLSC,simple_baseline,"(0.0, 2.0]",8816,0.851,0.578,1.136
+"above $1bn, pooled model",VOLSC,simple_baseline,"(2.0, 5.0]",8507,0.494,0.349,0.656
+"above $1bn, pooled model",VOLSC,simple_baseline,"(5.0, 10.0]",4325,0.393,0.221,0.593
+"above $1bn, pooled model",VOLSC,simple_baseline,"(10.0, inf]",2020,0.693,0.313,1.313
+"above $1bn, pooled model",BIN2,simple_baseline,"(-inf, -10.0]",436,2.064,0.709,3.753
+"above $1bn, pooled model",BIN2,simple_baseline,"(-10.0, -5.0]",1034,0.87,0.366,1.459
+"above $1bn, pooled model",BIN2,simple_baseline,"(-5.0, -2.0]",3471,1.325,0.898,1.82
+"above $1bn, pooled model",BIN2,simple_baseline,"(-2.0, 0.0]",6480,0.725,0.482,0.993
+"above $1bn, pooled model",BIN2,simple_baseline,"(0.0, 2.0]",8816,0.737,0.503,1.002
+"above $1bn, pooled model",BIN2,simple_baseline,"(2.0, 5.0]",8507,0.623,0.455,0.809
+"above $1bn, pooled model",BIN2,simple_baseline,"(5.0, 10.0]",4325,0.855,0.542,1.197
+"above $1bn, pooled model",BIN2,simple_baseline,"(10.0, inf]",2020,1.238,0.59,2.29
+"above $1bn, pooled model",LGB3,ml_baseline,"(-inf, -10.0]",436,0.688,0.0,1.46
+"above $1bn, pooled model",LGB3,ml_baseline,"(-10.0, -5.0]",1034,0.484,0.106,0.928
+"above $1bn, pooled model",LGB3,ml_baseline,"(-5.0, -2.0]",3471,0.634,0.393,0.909
+"above $1bn, pooled model",LGB3,ml_baseline,"(-2.0, 0.0]",6480,0.556,0.35,0.769
+"above $1bn, pooled model",LGB3,ml_baseline,"(0.0, 2.0]",8816,0.805,0.541,1.115
+"above $1bn, pooled model",LGB3,ml_baseline,"(2.0, 5.0]",8507,0.635,0.463,0.823
+"above $1bn, pooled model",LGB3,ml_baseline,"(5.0, 10.0]",4325,0.786,0.52,1.099
+"above $1bn, pooled model",LGB3,ml_baseline,"(10.0, inf]",2020,0.693,0.354,1.247
+"above $1bn, pooled model",LLQAR2,llqar_variant,"(-inf, -10.0]",436,1.147,0.248,2.118
+"above $1bn, pooled model",LLQAR2,llqar_variant,"(-10.0, -5.0]",1034,0.774,0.283,1.383
+"above $1bn, pooled model",LLQAR2,llqar_variant,"(-5.0, -2.0]",3471,0.98,0.675,1.334
+"above $1bn, pooled model",LLQAR2,llqar_variant,"(-2.0, 0.0]",6480,0.509,0.333,0.697
+"above $1bn, pooled model",LLQAR2,llqar_variant,"(0.0, 2.0]",8816,0.658,0.445,0.909
+"above $1bn, pooled model",LLQAR2,llqar_variant,"(2.0, 5.0]",8507,0.541,0.368,0.734
+"above $1bn, pooled model",LLQAR2,llqar_variant,"(5.0, 10.0]",4325,0.647,0.387,0.941
+"above $1bn, pooled model",LLQAR2,llqar_variant,"(10.0, inf]",2020,1.238,0.626,2.211
+"above $10bn, pooled model",FIXED,institutional,"(-inf, -10.0]",89,24.719,15.0,35.484
+"above $10bn, pooled model",FIXED,institutional,"(-10.0, -5.0]",189,3.175,0.922,6.283
+"above $10bn, pooled model",FIXED,institutional,"(-5.0, -2.0]",536,1.493,0.577,2.691
+"above $10bn, pooled model",FIXED,institutional,"(-2.0, 0.0]",1095,0.548,0.094,1.107
+"above $10bn, pooled model",FIXED,institutional,"(0.0, 2.0]",1459,0.617,0.262,1.037
+"above $10bn, pooled model",FIXED,institutional,"(2.0, 5.0]",1217,0.657,0.25,1.12
+"above $10bn, pooled model",FIXED,institutional,"(5.0, 10.0]",550,1.091,0.358,2.008
+"above $10bn, pooled model",FIXED,institutional,"(10.0, inf]",296,9.459,5.492,15.152
+"above $10bn, pooled model",LQR1,institutional,"(-inf, -10.0]",89,29.213,19.587,40.0
+"above $10bn, pooled model",LQR1,institutional,"(-10.0, -5.0]",189,8.995,5.728,12.888
+"above $10bn, pooled model",LQR1,institutional,"(-5.0, -2.0]",536,2.239,1.031,3.74
+"above $10bn, pooled model",LQR1,institutional,"(-2.0, 0.0]",1095,0.822,0.248,1.536
+"above $10bn, pooled model",LQR1,institutional,"(0.0, 2.0]",1459,0.617,0.262,1.037
+"above $10bn, pooled model",LQR1,institutional,"(2.0, 5.0]",1217,0.575,0.228,1.016
+"above $10bn, pooled model",LQR1,institutional,"(5.0, 10.0]",550,1.091,0.358,2.008
+"above $10bn, pooled model",LQR1,institutional,"(10.0, inf]",296,7.095,3.65,12.371
+"above $10bn, pooled model",ABS1,simple_baseline,"(-inf, -10.0]",89,7.865,2.468,14.818
+"above $10bn, pooled model",ABS1,simple_baseline,"(-10.0, -5.0]",189,0.529,0.0,1.802
+"above $10bn, pooled model",ABS1,simple_baseline,"(-5.0, -2.0]",536,0.56,0.0,1.278
+"above $10bn, pooled model",ABS1,simple_baseline,"(-2.0, 0.0]",1095,1.644,0.759,2.698
+"above $10bn, pooled model",ABS1,simple_baseline,"(0.0, 2.0]",1459,1.439,0.783,2.215
+"above $10bn, pooled model",ABS1,simple_baseline,"(2.0, 5.0]",1217,0.822,0.341,1.349
+"above $10bn, pooled model",ABS1,simple_baseline,"(5.0, 10.0]",550,0.727,0.169,1.579
+"above $10bn, pooled model",ABS1,simple_baseline,"(10.0, inf]",296,2.703,0.792,5.826
+"above $10bn, pooled model",QUAD1,simple_baseline,"(-inf, -10.0]",89,5.618,1.754,10.811
+"above $10bn, pooled model",QUAD1,simple_baseline,"(-10.0, -5.0]",189,0.529,0.0,1.802
+"above $10bn, pooled model",QUAD1,simple_baseline,"(-5.0, -2.0]",536,0.56,0.0,1.278
+"above $10bn, pooled model",QUAD1,simple_baseline,"(-2.0, 0.0]",1095,1.553,0.703,2.581
+"above $10bn, pooled model",QUAD1,simple_baseline,"(0.0, 2.0]",1459,1.508,0.76,2.371
+"above $10bn, pooled model",QUAD1,simple_baseline,"(2.0, 5.0]",1217,0.986,0.497,1.526
+"above $10bn, pooled model",QUAD1,simple_baseline,"(5.0, 10.0]",550,0.727,0.169,1.579
+"above $10bn, pooled model",QUAD1,simple_baseline,"(10.0, inf]",296,1.689,0.332,3.913
+"above $10bn, pooled model",BIN1,simple_baseline,"(-inf, -10.0]",89,4.494,0.961,9.412
+"above $10bn, pooled model",BIN1,simple_baseline,"(-10.0, -5.0]",189,1.587,0.0,4.286
+"above $10bn, pooled model",BIN1,simple_baseline,"(-5.0, -2.0]",536,1.866,0.599,3.471
+"above $10bn, pooled model",BIN1,simple_baseline,"(-2.0, 0.0]",1095,1.279,0.522,2.161
+"above $10bn, pooled model",BIN1,simple_baseline,"(0.0, 2.0]",1459,0.96,0.483,1.502
+"above $10bn, pooled model",BIN1,simple_baseline,"(2.0, 5.0]",1217,0.986,0.433,1.581
+"above $10bn, pooled model",BIN1,simple_baseline,"(5.0, 10.0]",550,1.636,0.728,2.726
+"above $10bn, pooled model",BIN1,simple_baseline,"(10.0, inf]",296,2.365,0.784,4.955
+"above $10bn, pooled model",LGB1,ml_baseline,"(-inf, -10.0]",89,3.371,0.0,7.692
+"above $10bn, pooled model",LGB1,ml_baseline,"(-10.0, -5.0]",189,1.587,0.0,4.286
+"above $10bn, pooled model",LGB1,ml_baseline,"(-5.0, -2.0]",536,2.239,0.907,3.885
+"above $10bn, pooled model",LGB1,ml_baseline,"(-2.0, 0.0]",1095,1.187,0.445,2.063
+"above $10bn, pooled model",LGB1,ml_baseline,"(0.0, 2.0]",1459,1.028,0.554,1.606
+"above $10bn, pooled model",LGB1,ml_baseline,"(2.0, 5.0]",1217,1.15,0.591,1.754
+"above $10bn, pooled model",LGB1,ml_baseline,"(5.0, 10.0]",550,1.273,0.515,2.231
+"above $10bn, pooled model",LGB1,ml_baseline,"(10.0, inf]",296,3.041,0.926,6.311
+"above $10bn, pooled model",LLQAR1,llqar,"(-inf, -10.0]",89,3.371,0.0,7.692
+"above $10bn, pooled model",LLQAR1,llqar,"(-10.0, -5.0]",189,1.587,0.0,4.286
+"above $10bn, pooled model",LLQAR1,llqar,"(-5.0, -2.0]",536,2.239,0.907,3.885
+"above $10bn, pooled model",LLQAR1,llqar,"(-2.0, 0.0]",1095,1.37,0.59,2.306
+"above $10bn, pooled model",LLQAR1,llqar,"(0.0, 2.0]",1459,0.96,0.475,1.539
+"above $10bn, pooled model",LLQAR1,llqar,"(2.0, 5.0]",1217,1.15,0.591,1.754
+"above $10bn, pooled model",LLQAR1,llqar,"(5.0, 10.0]",550,1.273,0.515,2.231
+"above $10bn, pooled model",LLQAR1,llqar,"(10.0, inf]",296,2.703,0.767,5.856
+"above $10bn, pooled model",LQR3,institutional,"(-inf, -10.0]",89,8.989,2.469,18.056
+"above $10bn, pooled model",LQR3,institutional,"(-10.0, -5.0]",189,2.646,0.515,5.289
+"above $10bn, pooled model",LQR3,institutional,"(-5.0, -2.0]",536,2.239,1.171,3.466
+"above $10bn, pooled model",LQR3,institutional,"(-2.0, 0.0]",1095,1.37,0.471,2.583
+"above $10bn, pooled model",LQR3,institutional,"(0.0, 2.0]",1459,0.822,0.339,1.427
+"above $10bn, pooled model",LQR3,institutional,"(2.0, 5.0]",1217,0.74,0.313,1.296
+"above $10bn, pooled model",LQR3,institutional,"(5.0, 10.0]",550,0.364,0.0,0.994
+"above $10bn, pooled model",LQR3,institutional,"(10.0, inf]",296,2.027,0.462,4.348
+"above $10bn, pooled model",ABS3,simple_baseline,"(-inf, -10.0]",89,6.742,1.087,15.854
+"above $10bn, pooled model",ABS3,simple_baseline,"(-10.0, -5.0]",189,1.587,0.0,4.146
+"above $10bn, pooled model",ABS3,simple_baseline,"(-5.0, -2.0]",536,1.866,0.917,2.953
+"above $10bn, pooled model",ABS3,simple_baseline,"(-2.0, 0.0]",1095,1.826,0.84,3.083
+"above $10bn, pooled model",ABS3,simple_baseline,"(0.0, 2.0]",1459,0.96,0.418,1.609
+"above $10bn, pooled model",ABS3,simple_baseline,"(2.0, 5.0]",1217,0.74,0.26,1.287
+"above $10bn, pooled model",ABS3,simple_baseline,"(5.0, 10.0]",550,0.364,0.0,0.994
+"above $10bn, pooled model",ABS3,simple_baseline,"(10.0, inf]",296,2.027,0.462,4.348
+"above $10bn, pooled model",VOLSC,simple_baseline,"(-inf, -10.0]",89,4.494,1.052,9.375
+"above $10bn, pooled model",VOLSC,simple_baseline,"(-10.0, -5.0]",189,1.058,0.0,3.409
+"above $10bn, pooled model",VOLSC,simple_baseline,"(-5.0, -2.0]",536,1.866,0.916,2.862
+"above $10bn, pooled model",VOLSC,simple_baseline,"(-2.0, 0.0]",1095,1.644,0.801,2.667
+"above $10bn, pooled model",VOLSC,simple_baseline,"(0.0, 2.0]",1459,1.165,0.597,1.78
+"above $10bn, pooled model",VOLSC,simple_baseline,"(2.0, 5.0]",1217,0.74,0.313,1.296
+"above $10bn, pooled model",VOLSC,simple_baseline,"(5.0, 10.0]",550,0.182,0.0,0.592
+"above $10bn, pooled model",VOLSC,simple_baseline,"(10.0, inf]",296,1.014,0.0,2.451
+"above $10bn, pooled model",BIN2,simple_baseline,"(-inf, -10.0]",89,7.865,1.538,16.855
+"above $10bn, pooled model",BIN2,simple_baseline,"(-10.0, -5.0]",189,1.587,0.0,4.146
+"above $10bn, pooled model",BIN2,simple_baseline,"(-5.0, -2.0]",536,2.239,1.048,3.696
+"above $10bn, pooled model",BIN2,simple_baseline,"(-2.0, 0.0]",1095,1.461,0.662,2.464
+"above $10bn, pooled model",BIN2,simple_baseline,"(0.0, 2.0]",1459,0.96,0.486,1.494
+"above $10bn, pooled model",BIN2,simple_baseline,"(2.0, 5.0]",1217,0.904,0.409,1.473
+"above $10bn, pooled model",BIN2,simple_baseline,"(5.0, 10.0]",550,0.545,0.0,1.285
+"above $10bn, pooled model",BIN2,simple_baseline,"(10.0, inf]",296,2.027,0.305,4.854
+"above $10bn, pooled model",LGB3,ml_baseline,"(-inf, -10.0]",89,1.124,0.0,3.614
+"above $10bn, pooled model",LGB3,ml_baseline,"(-10.0, -5.0]",189,0.0,0.0,0.0
+"above $10bn, pooled model",LGB3,ml_baseline,"(-5.0, -2.0]",536,0.187,0.0,0.651
+"above $10bn, pooled model",LGB3,ml_baseline,"(-2.0, 0.0]",1095,0.822,0.27,1.572
+"above $10bn, pooled model",LGB3,ml_baseline,"(0.0, 2.0]",1459,0.685,0.272,1.23
+"above $10bn, pooled model",LGB3,ml_baseline,"(2.0, 5.0]",1217,0.74,0.313,1.296
+"above $10bn, pooled model",LGB3,ml_baseline,"(5.0, 10.0]",550,0.545,0.0,1.277
+"above $10bn, pooled model",LGB3,ml_baseline,"(10.0, inf]",296,0.676,0.0,1.887
+"above $10bn, pooled model",LLQAR2,llqar_variant,"(-inf, -10.0]",89,3.371,0.0,7.692
+"above $10bn, pooled model",LLQAR2,llqar_variant,"(-10.0, -5.0]",189,1.587,0.0,4.146
+"above $10bn, pooled model",LLQAR2,llqar_variant,"(-5.0, -2.0]",536,1.679,0.793,2.74
+"above $10bn, pooled model",LLQAR2,llqar_variant,"(-2.0, 0.0]",1095,1.279,0.557,2.167
+"above $10bn, pooled model",LLQAR2,llqar_variant,"(0.0, 2.0]",1459,0.891,0.382,1.549
+"above $10bn, pooled model",LLQAR2,llqar_variant,"(2.0, 5.0]",1217,0.904,0.413,1.48
+"above $10bn, pooled model",LLQAR2,llqar_variant,"(5.0, 10.0]",550,0.545,0.0,1.277
+"above $10bn, pooled model",LLQAR2,llqar_variant,"(10.0, inf]",296,2.365,0.725,4.878
+"above $1bn, own model",FIXED,institutional,"(-inf, -10.0]",436,8.486,5.973,10.992
+"above $1bn, own model",FIXED,institutional,"(-10.0, -5.0]",1034,1.064,0.528,1.686
+"above $1bn, own model",FIXED,institutional,"(-5.0, -2.0]",3471,0.346,0.164,0.588
+"above $1bn, own model",FIXED,institutional,"(-2.0, 0.0]",6480,0.093,0.028,0.185
+"above $1bn, own model",FIXED,institutional,"(0.0, 2.0]",8816,0.159,0.079,0.246
+"above $1bn, own model",FIXED,institutional,"(2.0, 5.0]",8507,0.188,0.095,0.293
+"above $1bn, own model",FIXED,institutional,"(5.0, 10.0]",4325,0.324,0.171,0.504
+"above $1bn, own model",FIXED,institutional,"(10.0, inf]",2020,3.812,2.161,6.124
+"above $1bn, own model",LQR1,institutional,"(-inf, -10.0]",436,12.385,9.501,15.3
+"above $1bn, own model",LQR1,institutional,"(-10.0, -5.0]",1034,1.451,0.852,2.165
+"above $1bn, own model",LQR1,institutional,"(-5.0, -2.0]",3471,0.403,0.219,0.637
+"above $1bn, own model",LQR1,institutional,"(-2.0, 0.0]",6480,0.123,0.046,0.221
+"above $1bn, own model",LQR1,institutional,"(0.0, 2.0]",8816,0.181,0.091,0.284
+"above $1bn, own model",LQR1,institutional,"(2.0, 5.0]",8507,0.188,0.095,0.293
+"above $1bn, own model",LQR1,institutional,"(5.0, 10.0]",4325,0.324,0.171,0.504
+"above $1bn, own model",LQR1,institutional,"(10.0, inf]",2020,1.881,1.035,3.161
+"above $1bn, own model",ABS1,simple_baseline,"(-inf, -10.0]",436,0.459,0.0,1.124
+"above $1bn, own model",ABS1,simple_baseline,"(-10.0, -5.0]",1034,0.387,0.0,0.883
+"above $1bn, own model",ABS1,simple_baseline,"(-5.0, -2.0]",3471,0.432,0.217,0.705
+"above $1bn, own model",ABS1,simple_baseline,"(-2.0, 0.0]",6480,0.926,0.633,1.274
+"above $1bn, own model",ABS1,simple_baseline,"(0.0, 2.0]",8816,0.998,0.717,1.325
+"above $1bn, own model",ABS1,simple_baseline,"(2.0, 5.0]",8507,0.505,0.359,0.675
+"above $1bn, own model",ABS1,simple_baseline,"(5.0, 10.0]",4325,0.37,0.207,0.551
+"above $1bn, own model",ABS1,simple_baseline,"(10.0, inf]",2020,0.446,0.167,0.9
+"above $1bn, own model",QUAD1,simple_baseline,"(-inf, -10.0]",436,0.459,0.0,1.124
+"above $1bn, own model",QUAD1,simple_baseline,"(-10.0, -5.0]",1034,0.484,0.094,1.042
+"above $1bn, own model",QUAD1,simple_baseline,"(-5.0, -2.0]",3471,0.403,0.201,0.665
+"above $1bn, own model",QUAD1,simple_baseline,"(-2.0, 0.0]",6480,0.664,0.435,0.94
+"above $1bn, own model",QUAD1,simple_baseline,"(0.0, 2.0]",8816,0.964,0.697,1.253
+"above $1bn, own model",QUAD1,simple_baseline,"(2.0, 5.0]",8507,0.635,0.438,0.849
+"above $1bn, own model",QUAD1,simple_baseline,"(5.0, 10.0]",4325,0.509,0.292,0.753
+"above $1bn, own model",QUAD1,simple_baseline,"(10.0, inf]",2020,0.545,0.233,1.056
+"above $1bn, own model",BIN1,simple_baseline,"(-inf, -10.0]",436,0.229,0.0,0.716
+"above $1bn, own model",BIN1,simple_baseline,"(-10.0, -5.0]",1034,0.967,0.407,1.649
+"above $1bn, own model",BIN1,simple_baseline,"(-5.0, -2.0]",3471,0.778,0.474,1.109
+"above $1bn, own model",BIN1,simple_baseline,"(-2.0, 0.0]",6480,0.818,0.558,1.114
+"above $1bn, own model",BIN1,simple_baseline,"(0.0, 2.0]",8816,0.964,0.673,1.322
+"above $1bn, own model",BIN1,simple_baseline,"(2.0, 5.0]",8507,0.811,0.588,1.066
+"above $1bn, own model",BIN1,simple_baseline,"(5.0, 10.0]",4325,0.902,0.623,1.205
+"above $1bn, own model",BIN1,simple_baseline,"(10.0, inf]",2020,0.792,0.353,1.51
+"above $1bn, own model",LGB1,ml_baseline,"(-inf, -10.0]",436,0.459,0.0,1.124
+"above $1bn, own model",LGB1,ml_baseline,"(-10.0, -5.0]",1034,0.677,0.204,1.268
+"above $1bn, own model",LGB1,ml_baseline,"(-5.0, -2.0]",3471,0.576,0.328,0.891
+"above $1bn, own model",LGB1,ml_baseline,"(-2.0, 0.0]",6480,0.679,0.457,0.944
+"above $1bn, own model",LGB1,ml_baseline,"(0.0, 2.0]",8816,0.726,0.489,1.002
+"above $1bn, own model",LGB1,ml_baseline,"(2.0, 5.0]",8507,0.6,0.422,0.798
+"above $1bn, own model",LGB1,ml_baseline,"(5.0, 10.0]",4325,0.763,0.488,1.072
+"above $1bn, own model",LGB1,ml_baseline,"(10.0, inf]",2020,0.545,0.179,1.143
+"above $1bn, own model",LLQAR1,llqar,"(-inf, -10.0]",436,0.229,0.0,0.716
+"above $1bn, own model",LLQAR1,llqar,"(-10.0, -5.0]",1034,0.484,0.094,1.042
+"above $1bn, own model",LLQAR1,llqar,"(-5.0, -2.0]",3471,0.519,0.292,0.798
+"above $1bn, own model",LLQAR1,llqar,"(-2.0, 0.0]",6480,0.571,0.403,0.768
+"above $1bn, own model",LLQAR1,llqar,"(0.0, 2.0]",8816,0.578,0.398,0.784
+"above $1bn, own model",LLQAR1,llqar,"(2.0, 5.0]",8507,0.576,0.398,0.788
+"above $1bn, own model",LLQAR1,llqar,"(5.0, 10.0]",4325,0.509,0.292,0.753
+"above $1bn, own model",LLQAR1,llqar,"(10.0, inf]",2020,0.545,0.227,1.082
+"above $1bn, own model",LQR3,institutional,"(-inf, -10.0]",436,1.376,0.475,2.371
+"above $1bn, own model",LQR3,institutional,"(-10.0, -5.0]",1034,0.387,0.089,0.811
+"above $1bn, own model",LQR3,institutional,"(-5.0, -2.0]",3471,0.634,0.419,0.874
+"above $1bn, own model",LQR3,institutional,"(-2.0, 0.0]",6480,0.478,0.314,0.653
+"above $1bn, own model",LQR3,institutional,"(0.0, 2.0]",8816,0.692,0.476,0.939
+"above $1bn, own model",LQR3,institutional,"(2.0, 5.0]",8507,0.635,0.472,0.812
+"above $1bn, own model",LQR3,institutional,"(5.0, 10.0]",4325,0.601,0.355,0.894
+"above $1bn, own model",LQR3,institutional,"(10.0, inf]",2020,0.99,0.503,1.757
+"above $1bn, own model",ABS3,simple_baseline,"(-inf, -10.0]",436,0.688,0.0,1.467
+"above $1bn, own model",ABS3,simple_baseline,"(-10.0, -5.0]",1034,0.387,0.089,0.811
+"above $1bn, own model",ABS3,simple_baseline,"(-5.0, -2.0]",3471,0.519,0.315,0.763
+"above $1bn, own model",ABS3,simple_baseline,"(-2.0, 0.0]",6480,0.787,0.559,1.039
+"above $1bn, own model",ABS3,simple_baseline,"(0.0, 2.0]",8816,0.919,0.643,1.224
+"above $1bn, own model",ABS3,simple_baseline,"(2.0, 5.0]",8507,0.494,0.356,0.648
+"above $1bn, own model",ABS3,simple_baseline,"(5.0, 10.0]",4325,0.324,0.167,0.493
+"above $1bn, own model",ABS3,simple_baseline,"(10.0, inf]",2020,0.693,0.313,1.303
+"above $1bn, own model",VOLSC,simple_baseline,"(-inf, -10.0]",436,1.147,0.246,2.148
+"above $1bn, own model",VOLSC,simple_baseline,"(-10.0, -5.0]",1034,0.677,0.205,1.245
+"above $1bn, own model",VOLSC,simple_baseline,"(-5.0, -2.0]",3471,1.037,0.687,1.445
+"above $1bn, own model",VOLSC,simple_baseline,"(-2.0, 0.0]",6480,0.895,0.636,1.182
+"above $1bn, own model",VOLSC,simple_baseline,"(0.0, 2.0]",8816,0.783,0.526,1.05
+"above $1bn, own model",VOLSC,simple_baseline,"(2.0, 5.0]",8507,0.423,0.282,0.584
+"above $1bn, own model",VOLSC,simple_baseline,"(5.0, 10.0]",4325,0.301,0.154,0.472
+"above $1bn, own model",VOLSC,simple_baseline,"(10.0, inf]",2020,0.594,0.261,1.147
+"above $1bn, own model",BIN2,simple_baseline,"(-inf, -10.0]",436,0.917,0.226,1.774
+"above $1bn, own model",BIN2,simple_baseline,"(-10.0, -5.0]",1034,0.967,0.39,1.695
+"above $1bn, own model",BIN2,simple_baseline,"(-5.0, -2.0]",3471,0.864,0.543,1.217
+"above $1bn, own model",BIN2,simple_baseline,"(-2.0, 0.0]",6480,1.034,0.675,1.436
+"above $1bn, own model",BIN2,simple_baseline,"(0.0, 2.0]",8816,1.1,0.812,1.424
+"above $1bn, own model",BIN2,simple_baseline,"(2.0, 5.0]",8507,0.835,0.644,1.038
+"above $1bn, own model",BIN2,simple_baseline,"(5.0, 10.0]",4325,0.855,0.538,1.227
+"above $1bn, own model",BIN2,simple_baseline,"(10.0, inf]",2020,0.792,0.402,1.389
+"above $1bn, own model",LGB3,ml_baseline,"(-inf, -10.0]",436,0.917,0.226,1.8
+"above $1bn, own model",LGB3,ml_baseline,"(-10.0, -5.0]",1034,0.387,0.089,0.811
+"above $1bn, own model",LGB3,ml_baseline,"(-5.0, -2.0]",3471,0.634,0.389,0.894
+"above $1bn, own model",LGB3,ml_baseline,"(-2.0, 0.0]",6480,0.756,0.491,1.052
+"above $1bn, own model",LGB3,ml_baseline,"(0.0, 2.0]",8816,0.828,0.564,1.147
+"above $1bn, own model",LGB3,ml_baseline,"(2.0, 5.0]",8507,0.694,0.494,0.904
+"above $1bn, own model",LGB3,ml_baseline,"(5.0, 10.0]",4325,0.994,0.63,1.451
+"above $1bn, own model",LGB3,ml_baseline,"(10.0, inf]",2020,0.842,0.403,1.526
+"above $1bn, own model",LLQAR2,llqar_variant,"(-inf, -10.0]",436,0.917,0.226,1.774
+"above $1bn, own model",LLQAR2,llqar_variant,"(-10.0, -5.0]",1034,0.387,0.089,0.811
+"above $1bn, own model",LLQAR2,llqar_variant,"(-5.0, -2.0]",3471,0.576,0.343,0.842
+"above $1bn, own model",LLQAR2,llqar_variant,"(-2.0, 0.0]",6480,0.37,0.234,0.524
+"above $1bn, own model",LLQAR2,llqar_variant,"(0.0, 2.0]",8816,0.544,0.355,0.763
+"above $1bn, own model",LLQAR2,llqar_variant,"(2.0, 5.0]",8507,0.447,0.318,0.589
+"above $1bn, own model",LLQAR2,llqar_variant,"(5.0, 10.0]",4325,0.462,0.26,0.712
+"above $1bn, own model",LLQAR2,llqar_variant,"(10.0, inf]",2020,0.693,0.331,1.253
+"above $10bn, own model",FIXED,institutional,"(-inf, -10.0]",89,13.483,6.25,22.991
+"above $10bn, own model",FIXED,institutional,"(-10.0, -5.0]",189,0.529,0.0,1.802
+"above $10bn, own model",FIXED,institutional,"(-5.0, -2.0]",536,0.0,0.0,0.0
+"above $10bn, own model",FIXED,institutional,"(-2.0, 0.0]",1095,0.091,0.0,0.278
+"above $10bn, own model",FIXED,institutional,"(0.0, 2.0]",1459,0.274,0.066,0.553
+"above $10bn, own model",FIXED,institutional,"(2.0, 5.0]",1217,0.329,0.078,0.677
+"above $10bn, own model",FIXED,institutional,"(5.0, 10.0]",550,0.0,0.0,0.0
+"above $10bn, own model",FIXED,institutional,"(10.0, inf]",296,4.392,1.946,8.046
+"above $10bn, own model",LQR1,institutional,"(-inf, -10.0]",89,22.472,13.512,32.696
+"above $10bn, own model",LQR1,institutional,"(-10.0, -5.0]",189,1.587,0.0,3.572
+"above $10bn, own model",LQR1,institutional,"(-5.0, -2.0]",536,0.0,0.0,0.0
+"above $10bn, own model",LQR1,institutional,"(-2.0, 0.0]",1095,0.183,0.0,0.46
+"above $10bn, own model",LQR1,institutional,"(0.0, 2.0]",1459,0.343,0.07,0.642
+"above $10bn, own model",LQR1,institutional,"(2.0, 5.0]",1217,0.329,0.078,0.677
+"above $10bn, own model",LQR1,institutional,"(5.0, 10.0]",550,0.0,0.0,0.0
+"above $10bn, own model",LQR1,institutional,"(10.0, inf]",296,2.365,0.752,4.959
+"above $10bn, own model",ABS1,simple_baseline,"(-inf, -10.0]",89,2.247,0.0,5.618
+"above $10bn, own model",ABS1,simple_baseline,"(-10.0, -5.0]",189,0.0,0.0,0.0
+"above $10bn, own model",ABS1,simple_baseline,"(-5.0, -2.0]",536,0.187,0.0,0.645
+"above $10bn, own model",ABS1,simple_baseline,"(-2.0, 0.0]",1095,1.37,0.633,2.239
+"above $10bn, own model",ABS1,simple_baseline,"(0.0, 2.0]",1459,1.371,0.739,2.142
+"above $10bn, own model",ABS1,simple_baseline,"(2.0, 5.0]",1217,0.575,0.163,1.088
+"above $10bn, own model",ABS1,simple_baseline,"(5.0, 10.0]",550,0.0,0.0,0.0
+"above $10bn, own model",ABS1,simple_baseline,"(10.0, inf]",296,1.689,0.305,3.883
+"above $10bn, own model",QUAD1,simple_baseline,"(-inf, -10.0]",89,2.247,0.0,5.618
+"above $10bn, own model",QUAD1,simple_baseline,"(-10.0, -5.0]",189,0.0,0.0,0.0
+"above $10bn, own model",QUAD1,simple_baseline,"(-5.0, -2.0]",536,0.187,0.0,0.645
+"above $10bn, own model",QUAD1,simple_baseline,"(-2.0, 0.0]",1095,0.822,0.289,1.42
+"above $10bn, own model",QUAD1,simple_baseline,"(0.0, 2.0]",1459,1.234,0.671,1.923
+"above $10bn, own model",QUAD1,simple_baseline,"(2.0, 5.0]",1217,0.74,0.275,1.265
+"above $10bn, own model",QUAD1,simple_baseline,"(5.0, 10.0]",550,0.0,0.0,0.0
+"above $10bn, own model",QUAD1,simple_baseline,"(10.0, inf]",296,1.351,0.295,3.139
+"above $10bn, own model",BIN1,simple_baseline,"(-inf, -10.0]",89,1.124,0.0,3.614
+"above $10bn, own model",BIN1,simple_baseline,"(-10.0, -5.0]",189,0.529,0.0,1.802
+"above $10bn, own model",BIN1,simple_baseline,"(-5.0, -2.0]",536,1.119,0.228,2.182
+"above $10bn, own model",BIN1,simple_baseline,"(-2.0, 0.0]",1095,1.096,0.481,1.75
+"above $10bn, own model",BIN1,simple_baseline,"(0.0, 2.0]",1459,1.371,0.734,2.125
+"above $10bn, own model",BIN1,simple_baseline,"(2.0, 5.0]",1217,0.986,0.433,1.581
+"above $10bn, own model",BIN1,simple_baseline,"(5.0, 10.0]",550,0.364,0.0,0.935
+"above $10bn, own model",BIN1,simple_baseline,"(10.0, inf]",296,2.027,0.5,4.372
+"above $10bn, own model",LGB1,ml_baseline,"(-inf, -10.0]",89,2.247,0.0,5.618
+"above $10bn, own model",LGB1,ml_baseline,"(-10.0, -5.0]",189,0.0,0.0,0.0
+"above $10bn, own model",LGB1,ml_baseline,"(-5.0, -2.0]",536,0.373,0.0,0.966
+"above $10bn, own model",LGB1,ml_baseline,"(-2.0, 0.0]",1095,1.005,0.407,1.724
+"above $10bn, own model",LGB1,ml_baseline,"(0.0, 2.0]",1459,0.891,0.411,1.46
+"above $10bn, own model",LGB1,ml_baseline,"(2.0, 5.0]",1217,0.822,0.326,1.386
+"above $10bn, own model",LGB1,ml_baseline,"(5.0, 10.0]",550,0.545,0.0,1.273
+"above $10bn, own model",LGB1,ml_baseline,"(10.0, inf]",296,1.689,0.0,4.428
+"above $10bn, own model",LLQAR1,llqar,"(-inf, -10.0]",89,1.124,0.0,3.614
+"above $10bn, own model",LLQAR1,llqar,"(-10.0, -5.0]",189,0.0,0.0,0.0
+"above $10bn, own model",LLQAR1,llqar,"(-5.0, -2.0]",536,0.187,0.0,0.645
+"above $10bn, own model",LLQAR1,llqar,"(-2.0, 0.0]",1095,0.822,0.288,1.445
+"above $10bn, own model",LLQAR1,llqar,"(0.0, 2.0]",1459,0.822,0.348,1.365
+"above $10bn, own model",LLQAR1,llqar,"(2.0, 5.0]",1217,0.657,0.235,1.198
+"above $10bn, own model",LLQAR1,llqar,"(5.0, 10.0]",550,0.0,0.0,0.0
+"above $10bn, own model",LLQAR1,llqar,"(10.0, inf]",296,1.689,0.332,3.913
+"above $10bn, own model",LQR3,institutional,"(-inf, -10.0]",89,4.494,1.052,9.375
+"above $10bn, own model",LQR3,institutional,"(-10.0, -5.0]",189,0.0,0.0,0.0
+"above $10bn, own model",LQR3,institutional,"(-5.0, -2.0]",536,0.56,0.0,1.325
+"above $10bn, own model",LQR3,institutional,"(-2.0, 0.0]",1095,0.731,0.268,1.305
+"above $10bn, own model",LQR3,institutional,"(0.0, 2.0]",1459,0.48,0.197,0.828
+"above $10bn, own model",LQR3,institutional,"(2.0, 5.0]",1217,0.74,0.313,1.296
+"above $10bn, own model",LQR3,institutional,"(5.0, 10.0]",550,0.182,0.0,0.6
+"above $10bn, own model",LQR3,institutional,"(10.0, inf]",296,1.014,0.0,2.451
+"above $10bn, own model",ABS3,simple_baseline,"(-inf, -10.0]",89,3.371,0.0,7.407
+"above $10bn, own model",ABS3,simple_baseline,"(-10.0, -5.0]",189,0.0,0.0,0.0
+"above $10bn, own model",ABS3,simple_baseline,"(-5.0, -2.0]",536,0.373,0.0,1.008
+"above $10bn, own model",ABS3,simple_baseline,"(-2.0, 0.0]",1095,1.005,0.27,2.151
+"above $10bn, own model",ABS3,simple_baseline,"(0.0, 2.0]",1459,0.617,0.271,1.045
+"above $10bn, own model",ABS3,simple_baseline,"(2.0, 5.0]",1217,0.493,0.159,0.896
+"above $10bn, own model",ABS3,simple_baseline,"(5.0, 10.0]",550,0.0,0.0,0.0
+"above $10bn, own model",ABS3,simple_baseline,"(10.0, inf]",296,0.676,0.0,1.887
+"above $10bn, own model",VOLSC,simple_baseline,"(-inf, -10.0]",89,4.494,1.052,9.375
+"above $10bn, own model",VOLSC,simple_baseline,"(-10.0, -5.0]",189,0.0,0.0,0.0
+"above $10bn, own model",VOLSC,simple_baseline,"(-5.0, -2.0]",536,1.679,0.794,2.674
+"above $10bn, own model",VOLSC,simple_baseline,"(-2.0, 0.0]",1095,1.644,0.801,2.667
+"above $10bn, own model",VOLSC,simple_baseline,"(0.0, 2.0]",1459,1.028,0.51,1.634
+"above $10bn, own model",VOLSC,simple_baseline,"(2.0, 5.0]",1217,0.657,0.239,1.188
+"above $10bn, own model",VOLSC,simple_baseline,"(5.0, 10.0]",550,0.182,0.0,0.592
+"above $10bn, own model",VOLSC,simple_baseline,"(10.0, inf]",296,0.676,0.0,1.887
+"above $10bn, own model",BIN2,simple_baseline,"(-inf, -10.0]",89,3.371,0.0,7.407
+"above $10bn, own model",BIN2,simple_baseline,"(-10.0, -5.0]",189,0.529,0.0,1.734
+"above $10bn, own model",BIN2,simple_baseline,"(-5.0, -2.0]",536,1.866,0.949,2.92
+"above $10bn, own model",BIN2,simple_baseline,"(-2.0, 0.0]",1095,1.553,0.577,2.869
+"above $10bn, own model",BIN2,simple_baseline,"(0.0, 2.0]",1459,1.371,0.749,2.143
+"above $10bn, own model",BIN2,simple_baseline,"(2.0, 5.0]",1217,1.315,0.727,1.936
+"above $10bn, own model",BIN2,simple_baseline,"(5.0, 10.0]",550,0.364,0.0,0.951
+"above $10bn, own model",BIN2,simple_baseline,"(10.0, inf]",296,1.014,0.0,2.871
+"above $10bn, own model",LGB3,ml_baseline,"(-inf, -10.0]",89,3.371,0.0,7.407
+"above $10bn, own model",LGB3,ml_baseline,"(-10.0, -5.0]",189,0.0,0.0,0.0
+"above $10bn, own model",LGB3,ml_baseline,"(-5.0, -2.0]",536,0.56,0.0,1.305
+"above $10bn, own model",LGB3,ml_baseline,"(-2.0, 0.0]",1095,1.005,0.19,2.162
+"above $10bn, own model",LGB3,ml_baseline,"(0.0, 2.0]",1459,0.754,0.283,1.352
+"above $10bn, own model",LGB3,ml_baseline,"(2.0, 5.0]",1217,0.657,0.239,1.188
+"above $10bn, own model",LGB3,ml_baseline,"(5.0, 10.0]",550,0.364,0.0,0.951
+"above $10bn, own model",LGB3,ml_baseline,"(10.0, inf]",296,1.014,0.0,2.871
+"above $10bn, own model",LLQAR2,llqar_variant,"(-inf, -10.0]",89,3.371,0.0,7.407
+"above $10bn, own model",LLQAR2,llqar_variant,"(-10.0, -5.0]",189,0.0,0.0,0.0
+"above $10bn, own model",LLQAR2,llqar_variant,"(-5.0, -2.0]",536,0.746,0.17,1.555
+"above $10bn, own model",LLQAR2,llqar_variant,"(-2.0, 0.0]",1095,0.913,0.328,1.685
+"above $10bn, own model",LLQAR2,llqar_variant,"(0.0, 2.0]",1459,0.754,0.328,1.308
+"above $10bn, own model",LLQAR2,llqar_variant,"(2.0, 5.0]",1217,0.74,0.313,1.296
+"above $10bn, own model",LLQAR2,llqar_variant,"(5.0, 10.0]",550,0.545,0.0,1.277
+"above $10bn, own model",LLQAR2,llqar_variant,"(10.0, inf]",296,1.014,0.0,2.871
