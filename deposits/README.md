@@ -72,6 +72,29 @@ python make_figure.py
 
 `tune` and `test` stop after about four minutes and save their progress. Repeat each one until it prints `left 0`. The FDIC revises old filings, so a fresh download can move the numbers slightly.
 
+## Live forecast for 2026 Q4
+
+`forecasts/2026Q4.csv` holds the 99% outflow level for 4,033 banks, one row per FDIC certificate number and one column per model. It was made on 25 December 2026 from filings up to 30 September, before the quarter had ended and before any bank had reported on it. The models and settings are the ones tested above and nothing was retuned.
+
+Scoring rules, fixed before the outcome exists:
+
+- **Growth-only LLQAR** should have a lower pinball loss than the fixed level and the straight line.
+- **Two-input LLQAR** should have a lower pinball loss than the fixed level and the three-input line.
+- **Breach rates** for both should fall between 0.5% and 2%.
+- Banks with a merger, branch sale or other deal in the quarter are left out. Banks that file no report are counted and stated.
+- The result goes here whichever way it falls.
+
+One quarter is a small test. Growth-only LLQAR beat the fixed level in 42 of the 43 quarters already scored, so a win there is expected. Two-input LLQAR beat the three-input line in only 31 of 43. Its breach rate was inside 0.5% to 2% in 31 of 43 and the growth-only version's was in 36 of 43, so either could miss that rule by chance.
+
+To score it once the FDIC has published the quarter:
+
+```bash
+rm raw/his_2026.parquet
+python download.py q 2026Q4
+python download.py h 2027
+python forecast.py score 2026Q4
+```
+
 ## Related work
 
 - Gelman, M., & MacKinlay, A. (2023). [*Dynamic Deposits: The Role of Inflows on Future Outflows*](https://www.communitybanking.org/-/media/files/communitybanking/2023/dynamic-deposits-the-role-of-inflows-on-future-outflows.pdf?sc_lang=en). Links past inflows to later outflows on average.

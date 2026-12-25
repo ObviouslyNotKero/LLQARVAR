@@ -11,8 +11,8 @@ def get(p,**k):
         except requests.RequestException: pass
         time.sleep(2**i)
     raise SystemExit(f'failed {p} {k}')
-def quarters():
-    for q in pd.period_range('1992Q4','2026Q3',freq='Q'):
+def quarters(last='2026Q3'):
+    for q in pd.period_range('1992Q4',last,freq='Q'):
         f=f'raw/fin_{q}.parquet'
         if os.path.exists(f): continue
         n,L=1,[]
@@ -29,8 +29,8 @@ def block(a,b):
     m=a+(b-a)//2
     if m<=a: m=a
     return block(a,m)+block(m+pd.Timedelta(days=1),b)
-def history():
-    for y in range(1992,2027):
+def history(last=2026):
+    for y in range(1992,int(last)+1):
         f=f'raw/his_{y}.parquet'
         if os.path.exists(f): continue
         L=[]
@@ -39,4 +39,4 @@ def history():
 def failures():
     j=get('failures',fields='CERT,NAME,FAILDATE,RESTYPE,RESTYPE1,QBFDEP,QBFASSET',limit=10000)
     t=pd.DataFrame([x['data'] for x in j['data']]);assert len(t)==j['meta']['total'];t.astype(str).to_parquet('raw/fail.parquet');print('failures',len(t))
-{'q':quarters,'h':history,'f':failures}[sys.argv[1]]()
+{'q':quarters,'h':history,'f':failures}[sys.argv[1]](*sys.argv[2:])
