@@ -1,6 +1,6 @@
 # LLQAR for Tail Risk: Bank Deposits and Daily VaR
 
-A rolling out-of-sample backtest of one-day-ahead Value-at-Risk (VaR) forecasts for Bitcoin, Ethereum, Tesla and the S&P 500. It tests whether the local linear quantile autoregression (LLQAR) method proposed by Kamronnaher et al. (2024) beats standard GARCH models, and whether any advantage appears in crisis periods.
+Two tests of local linear quantile autoregression (LLQAR), a method that forecasts worst-case outcomes from similar past cases. It failed on daily Value-at-Risk, where similar days are scarce. It worked on US bank deposit outflows, where there are thousands of similar cases.
 
 ## Main result: bank deposit outflows
 
@@ -16,6 +16,8 @@ The daily VaR backtest below failed. LLQAR needs plenty of past cases that look 
 Full results, limits and code are in [`deposits/`](deposits/README.md).
 
 ## Original project: daily VaR
+
+A rolling out-of-sample backtest of one-day-ahead Value-at-Risk (VaR) forecasts for Bitcoin, Ethereum, Tesla and the S&P 500. It tests whether the local linear quantile autoregression (LLQAR) method proposed by Kamronnaher et al. (2024) beats standard GARCH models, and whether any advantage appears in crisis periods.
 
 > **Headline result.** In this implementation, LLQAR does **not** outperform GARCH or plain historical simulation. It has the highest pinball loss on every asset at both confidence levels, its only coverage advantage is over the GARCH models on the S&P 500 at 95%, and it is weakest in sudden-shock regimes such as the COVID crash. The result is a negative one, and the [limitations](#limitations) section explains how far it can be generalised.
 
