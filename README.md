@@ -8,6 +8,8 @@ The daily VaR backtest below failed. LLQAR needs plenty of past cases that look 
 
 ![Worst 1% outflow against last quarter's growth](deposits/figures/u_shape.png)
 
+I also tested the method on mutual fund redemptions, using SEC filings. It beat one fixed level by 13.6% on 109,074 unseen fund-quarters, but the rise in risk after fast growth came mostly from funds used for short-term trading. That test was run after the bank one and its code is not included here. Bank deposits remain the main result:
+
 - **The risk is U-shaped.** Banks that just shrank fast and banks that just grew fast both face much larger worst-case losses than stable ones.
 - **LLQAR fits that shape.** On 202,357 unseen bank-quarters its 99% pinball loss is 20.1% below one fixed level and 16.8% below a straight line.
 - **A simple table comes within 0.5%**, so the finding is the shape more than the algorithm.
